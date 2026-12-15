@@ -2,7 +2,7 @@
 	"name": "quick",
 	"displayName": "Quick",
 	"description": "",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"publisher": "sun-xm",
 	"engines": {
 		"vscode": "^1.78.1"
@@ -30,7 +30,7 @@
 			},
 			{
 				"command": "quick.cmakeW32View",
-				"title": "Quick: Start cmake Win32 View application"
+				"title": "Quick: Start cmake W32 GUI application"
 			},
 			{
 				"command": "quick.cmakeCsConsole",
